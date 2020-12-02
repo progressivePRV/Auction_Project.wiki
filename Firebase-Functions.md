@@ -148,7 +148,7 @@ Using this function, a user can delete a  device token associated with the uid f
 For our application, we have user cloud firestore for storing all data
 We have the following two collection in our database.
 
-**1. user**
+**1. users**
 
 This collection stores all the user in the system. It has the following structure. 
 
