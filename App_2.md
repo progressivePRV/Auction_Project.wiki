@@ -17,16 +17,16 @@ Brife about two types of notification:
 
 
 ### Implementatioin
- - First you need to generate FMC regeistration token using which firebae ca identify the device. You need to store this token into the server so that i can be used to send notipication to specfic device/user.
- - This can change in future so, every time send newly generated token to server on OnNewToken Callback( it will be in FMC listner)
- - If there is Background notification nothing to do it will clicking on it will open the app.
- - If there is ForeGround notification, after receving it, using code create/generate new notificaton. In that we have Set:
-  - setLargeIcon : icon will be displayed in pop up notification
-  - setSmallIcon : icon will be displayed in status bar
-  - setContentTitle : It is Titile of Notification
-  - setContentText : It is body of Notification
-  - setContentIntent : This intent should be called on clicking on notification
-  - setAutoCancel : make it diappere after clicking on it
-  - setStyle : if the content of you notification is large you might need drop down button to show whole message
-  - setDefaults : all other settings to be left at default
-  - setPriority : It defines priority, if hihg means deleiver right away, if low means delivery after user unlocks the mobile and save battry.
+ - First, you need to generate an FMC registration token using which firebase ca identify the device. You need to store this token into the server so that it can be used to send notifications to specific devices/users.
+ - This can change in the future so, every time send the newly generated token to the server on OnNewToken Callback( it will be in FMC listener)
+ - If there is a Background notification nothing to do, clicking on it will open the app.
+ - If there is a ForeGround notification, after receiving it, using code creates/generates a new notification. In that we have Set:
+   - setLargeIcon: an icon will be displayed in the pop up notification
+   - setSmallIcon: an icon will be displayed in the status bar
+   - setContentTitle : It is Titile of Notification
+   - setContentText : It is body of Notification
+   - setContentIntent: This intent should be called on clicking on notification
+   - setAutoCancel: make it disappear after clicking on it
+   - setStyle: if the content of your notification is large you might need a drop down button to show the whole message
+   - setDefaults: all other settings to be left at default
+   - setPriority: It defines priority, if high means deliver right away if low means delivery after a user unlocks the mobile and save battery.
