@@ -57,7 +57,7 @@ As shown in the above screenshot, all the items won by the user in the auction i
 4. ## **Auction Placed**
 
 ### `Design`
-<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/auction_placed.jpeg" width="200" height="395"><br>
+<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/auctions_placed.jpeg" width="200" height="395"><br>
 
 As shown in the above screenshot, this is the user auction list that is displayed. Each item in the list will have its item name, auction start date, start bid, and the current highest bid.
 
@@ -74,13 +74,13 @@ The items are displayed in three categories here based on the color code. The or
 
 The below screenshot shows how a user can cancel a item that has placed for bid. Note this option only comes if the item has not yet gone in the process of bidding.
 
-<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/cancel_item.jpeg" width="200" height="395"><be>
+<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/ccurrent_bid_items.png" width="200" height="395"><be>
 
 >* The user has an option to either settle a bid or cancel a bid if the bid is in progress. If the user clicks on settle bid then the money will be taken from the highest bidder and the user will sell the item highest bidder. And if the user clicks on cancel bid then the item will be canceled from the auction list.
  
 The alert box using the user when the user clicks on the in progress item.
 
-<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/settle_bid.jpeg" width="200" height="395"><be>
+<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/auctions_placed_options.jpeg" width="200" height="395"><be>
 
 5. ## **Add Money**
 
