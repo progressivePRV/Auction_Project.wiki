@@ -25,7 +25,7 @@ While signing up the user will provide:
 > - Then call a Firebase Callable function using Firebase Authentication to verify the user. It also generates [FMC](https://github.com/progressivePRV/Auction_Project/wiki/App_2/_edit#notification) registration token and sends it to Server with the user's other data >like opening balance.
 >If while doing any of the above calls app encounter any error, the user will not be created.
 
-1. ## **All Auctions**
+3. ## **All Auctions**
 
 ### `Design`
 <img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/all_auctions.jpeg" width="200" height="395"><br>
@@ -46,7 +46,7 @@ The screen of entering the amount to bid is displayed as shown below.
 
 <img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/enter_bid_amount.jpeg" width="200" height="395"><be>
 
-2. ## **Placed Bids**
+4. ## **Placed Bids**
 
 ### `Design`
 <img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/placed_bids.jpeg" width="200" height="395"><br>
@@ -67,7 +67,7 @@ The alert box using the user that the user is the highest bidder and if the user
 
 <img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/give_up_bid.jpeg" width="200" height="395"><be>
 
-3. ## **Won Items**
+5. ## **Won Items**
 
 ### `Design`
 <img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/won_items.jpeg" width="200" height="395"><br>
@@ -79,7 +79,7 @@ As shown in the above screenshot, all the items won by the user in the auction i
 > * User can see all the auction items that the user has won so far.
 > * As mentioned above it displays the item name, date, and the amount for winning.
 
-4. ## **Auction Placed**
+6. ## **Auction Placed**
 
 ### `Design`
 <img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/auctions_placed.jpeg" width="200" height="395"><br>
@@ -107,7 +107,7 @@ The alert box using the user when the user clicks on the in progress item.
 
 <img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/auctions_placed_options.jpeg" width="200" height="395"><be>
 
-5. ## **Add Money**
+7. ## **Add Money**
 
 ### `Design`
 <img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/add_money.jpeg" width="200" height="395"><br>
@@ -119,7 +119,7 @@ As shown in the above screenshot, the add money screen is for add money to the u
 > * User can see all the balance amount and the hold amount available at the moment.
 > * User has to add the amount to be added and click on add button.
 
-6. ## **Post New Item**
+8. ## **Post New Item**
 
 ### `Design`
 <img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/post_new_item.jpeg" width="200" height="395"><br>
@@ -132,9 +132,10 @@ As shown in the above screenshot, the Post New Item screen is for the user to po
 > * The Start bid amount for the item need to entered
 > * The minimum final bid amount for the item needs to be entered. So that once the bid reaches the minimum final bid then the user will get notification.
 
-## Notification
+9. ## **Notification**
 ### `Design`
-<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/post_new_item.jpeg" width="200" height="395"><br>
+<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/notification_popup.jpeg" width="200" height="395">  
+<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/notification_tray.jpeg" width="200" height="395"><br>
 For this project, we are using Firebase Cloud Messaging [(FMC)](https://firebase.google.com/docs/cloud-messaging) to send the push notifications.
 To start with FMC Pre-requesite are => [Setup](https://firebase.google.com/docs/cloud-messaging/android/client)
 Brief about the setup:
