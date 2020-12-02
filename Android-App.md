@@ -153,19 +153,19 @@ Brief about two types of notification:
 
 
 ### `Implementation`
-(how the app handles the notification and provides data to the server)
- - First, you need to generate an FMC registration token using which firebase can identify the device. You need to store this token into the server so that it can be used to send notifications to specific devices/users.
- - This can change in the future so, every time send the newly generated token to the server on OnNewToken Callback( it will be in FMC listener)
- - If there is a Background notification nothing to do, clicking on it will open the app.
- - If there is a ForeGround notification, after receiving it, using code creates/generates a new notification. In that we have Set:
-   - setLargeIcon: an icon will be displayed in the pop-up notification
-   - setSmallIcon: an icon will be displayed in the status bar
-   - setContentTitle : It is Titile of Notification
-   - setContentText : It is body of Notification
-   - setContentIntent: This intent should be called on clicking on the notification
-   - setAutoCancel: make it disappear after clicking on it
-   - setStyle: if the content of your notification is large you might need a drop-down button to show the whole message
-   - setDefaults: all other settings to be left at default
-   - setPriority: It defines priority, if high means deliver right away if low means delivery after a user unlocks the mobile and save battery.
- - For ForeGround Notification to send/generate notification via App, App needs to have Notification channel(with which device running android 8 and above will not work properly).
- - Notification Channel is created in First Activity (in this case it is login activity).
+>(how the app handles the notification and provides data to the server)
+> - First, you need to generate an FMC registration token using which firebase can identify the device. You need to store this token into the server so >that it can be used to send notifications to specific devices/users.
+> - This can change in the future so, every time send the newly generated token to the server on OnNewToken Callback( it will be in FMC listener)
+> - If there is a Background notification nothing to do, clicking on it will open the app.
+>- If there is a ForeGround notification, after receiving it, using code creates/generates a new notification. In that we have Set:
+>   - setLargeIcon: an icon will be displayed in the pop-up notification
+>   - setSmallIcon: an icon will be displayed in the status bar
+>   - setContentTitle : It is Titile of Notification
+>   - setContentText : It is body of Notification
+>   - setContentIntent: This intent should be called on clicking on the notification
+>   - setAutoCancel: make it disappear after clicking on it
+>   - setStyle: if the content of your notification is large you might need a drop-down button to show the whole message
+>   - setDefaults: all other settings to be left at default
+>   - setPriority: It defines priority, if high means deliver right away if low means delivery after a user unlocks the mobile and save battery.
+> - For ForeGround Notification to send/generate notification via App, App needs to have Notification channel(with which device running android 8 and >above will not work properly).
+> - Notification Channel is created in First Activity (in this case it is login activity).
