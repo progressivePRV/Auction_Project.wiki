@@ -1,12 +1,12 @@
 ## LogIn
-![Sign-up Screen](currently not here)
+<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/Aution_app_login.jpeg" width="200" height="395"><br>
 Here registered Users will provide the email id and password using which App will call FireBaseAuthentication `signInWithEmailAndPassword` function. which will verify the user.
 After this app will call `updateDeviceToken` callable FirebaseCloud function to map the user with the login device, to send the user notification to the mapped device.
 
 In addition to all this as this is the launcher activity for the app, here we will create a notification channel which will be used for sending notifications to the notification tray if it arrives while the app is in the foreground.  
 
 ## SignUp
-![Sign-up Screen](currently not here)
+<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/Aution_app_sign-up.jpeg" width="200" height="395"><br>
 While signing up the user will provide:
  - First Name
  - Last Name
