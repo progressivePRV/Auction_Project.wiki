@@ -143,6 +143,9 @@ We have the following two collection in our database.
 
 This collection stores all the user in the system. It has the following structure. 
 
+<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/users.png" width="1000" height="500"><br>
+[Database schema](https://github.com/progressivePRV/Auction_Project/blob/main/Images/user.png)
+
     {
       "name": "user name",
       "device_token": "token associated with user device",
@@ -161,6 +164,9 @@ This collection stores all the user in the system. It has the following structur
 **2. Auctions**
 
 This collection stores all the auction items present in the system. It has the following structure
+
+<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/auctions.png" width="1000" height="500"><br>
+[Database schema](https://github.com/progressivePRV/Auction_Project/blob/main/Images/auctions.png)
 
     {
       "owner_id": "user id of auction owner/creator",
