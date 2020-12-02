@@ -74,7 +74,7 @@ The items are displayed in three categories here based on the color code. The or
 
 The below screenshot shows how a user can cancel a item that has placed for bid. Note this option only comes if the item has not yet gone in the process of bidding.
 
-<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/cancel_item.png" width="200" height="395"><be>
+<img src="https://github.com/progressivePRV/Auction_Project/blob/main/Images/cancel_bid.jpeg" width="200" height="395"><be>
 
 >* The user has an option to either settle a bid or cancel a bid if the bid is in progress. If the user clicks on settle bid then the money will be taken from the highest bidder and the user will sell the item highest bidder. And if the user clicks on cancel bid then the item will be canceled from the auction list.
  
