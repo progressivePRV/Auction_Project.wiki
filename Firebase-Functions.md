@@ -18,6 +18,7 @@ This project is deployed using firebase. We have created firebase callable funct
 12. getUser
 13. getCreatedItems
 14. getItem
+15. deleteDeviceToken
 
 Every function needs a data and a context to be passed to it. The data is the data required to perform operations in the function and the context is where the authentication information will get passed. Before we proceed to see what each function does, we will see how authentication is done using the context for each function.
 
@@ -133,6 +134,14 @@ This functions fetches all the auction items created by the logged in user.
         "itemId":"<id>"
     } 
 This function fetches the item details of a specific item.
+
+**2. deleteDeviceToken**
+
+    data:{
+        
+    }
+Using this function, a user can delete a  device token associated with the uid found in the context.auth. This function would be called to remove the device token when user logs out. Upon deleting the device token, the user will no longer get the push notifications for that user until a new one is saved to the user account. 
+
 
 ### `Database Schema`
 
